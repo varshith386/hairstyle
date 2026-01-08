@@ -1,1 +1,36 @@
-third_party
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# ML / AI assets
+pretrained_weights/
+*.pkl
+*.pt
+*.onnx
+*.h5
+
+# Generated images & data
+data/output/
+data/input/
+*.jpg
+*.png
+*.webp
+
+# Logs & temp
+*.log
+*.tmp
+
+# Third-party code
+third_party/
